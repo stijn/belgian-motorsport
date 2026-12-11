@@ -164,7 +164,7 @@ export const es: Dict = {
     title: 'Privacidad',
     description: 'Qué hace Belgian Motorsport con tus datos, y qué no: sin cookies, sin rastreadores y con un formulario de contacto que va directo a un buzón.',
     heading: 'Breve, porque hay *poco que contar*',
-    intro: 'Este sitio es un portfolio. No instala cookies, no usa analíticas y no carga nada de empresas de publicidad ni de rastreo.',
+    intro: 'Este sitio es un portfolio. No instala cookies y no carga nada de empresas de publicidad ni de rastreo. Lo único que se mide son las visitas, con Cloudflare Web Analytics: sin cookies y sin identificarte.',
     sections: [
       {
         h: 'El formulario de contacto',
@@ -176,7 +176,7 @@ export const es: Dict = {
       },
       {
         h: 'Alojamiento',
-        p: 'El sitio lo sirve Cloudflare, que guarda los registros técnicos habituales, de corta duración, para operar y proteger el servicio. Tras tu primera visita, tu navegador puede guardar una copia del sitio para abrirlo sin conexión; esa copia se queda en tu dispositivo.',
+        p: 'El sitio lo sirve Cloudflare, que guarda los registros técnicos habituales, de corta duración, para operar y proteger el servicio. Tras tu primera visita, tu navegador puede guardar una copia del sitio para abrirlo sin conexión; esa copia se queda en tu dispositivo. Cloudflare Web Analytics, un pequeño script de la misma empresa, cuenta las páginas vistas y mide la velocidad de carga; no instala cookies ni guarda quién eres.',
       },
       {
         h: 'Fotos y vídeos',

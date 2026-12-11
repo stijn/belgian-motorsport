@@ -163,7 +163,7 @@ export const nl: Dict = {
     title: 'Privacy',
     description: 'Wat Belgian Motorsport wel en niet doet met je gegevens: geen cookies, geen trackers, en een contactformulier dat rechtstreeks naar een inbox gaat.',
     heading: 'Kort, want er is *weinig te vertellen*',
-    intro: 'Deze site is een portfolio. Ze plaatst geen cookies, meet geen bezoekers en laadt niets van advertentie- of trackingbedrijven.',
+    intro: 'Deze site is een portfolio. Ze plaatst geen cookies en laadt niets van advertentie- of trackingbedrijven. Het enige wat gemeten wordt, is het aantal bezoeken, met Cloudflare Web Analytics: zonder cookies en zonder dat je herkend wordt.',
     sections: [
       {
         h: 'Het contactformulier',
@@ -175,7 +175,7 @@ export const nl: Dict = {
       },
       {
         h: 'Hosting',
-        p: 'De site wordt geleverd door Cloudflare, dat de gebruikelijke kortstondige technische logs bijhoudt om de dienst te laten draaien en te beschermen. Na je eerste bezoek kan je browser een kopie van de site bewaren zodat ze ook zonder verbinding opent; die kopie blijft op je toestel.',
+        p: 'De site wordt geleverd door Cloudflare, dat de gebruikelijke kortstondige technische logs bijhoudt om de dienst te laten draaien en te beschermen. Na je eerste bezoek kan je browser een kopie van de site bewaren zodat ze ook zonder verbinding opent; die kopie blijft op je toestel. Cloudflare Web Analytics, een klein script van hetzelfde bedrijf, telt paginaweergaven en meet de laadsnelheid; het plaatst geen cookies en houdt niet bij wie je bent.',
       },
       {
         h: 'Foto’s en films',

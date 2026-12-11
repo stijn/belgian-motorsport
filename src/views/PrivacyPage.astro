@@ -10,7 +10,7 @@ interface Props {
 }
 const { lang } = Astro.props;
 const d = t(lang);
-const updated = new Intl.DateTimeFormat(d.htmlLang, { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date('2026-11-11'));
+const updated = new Intl.DateTimeFormat(d.htmlLang, { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date('2026-12-12'));
 ---
 <Base lang={lang} path="/privacy/" title={`${d.privacy.title} — ${site.name}`} description={d.privacy.description} card="privacy" cardAlt={d.meta.cardPrivacy}>
   <section class="section">

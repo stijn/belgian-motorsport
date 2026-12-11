@@ -9,6 +9,12 @@
   too small. Not before go-live.
 - Prints and licensing: a short page with prices, when he has decided them.
 
+## 1.11.1 (2026-12-12)
+
+- Cloudflare Web Analytics, which Stijn switched on for the zone in November, now actually runs: the
+  security policy allows its beacon and its endpoint. The privacy page says so in six languages (page
+  views and page speed, no cookies, no identification) and carries today's date.
+
 ## 1.11.0 (2026-12-12)
 
 - Turnstile on the contact form. A month of live traffic brought only spam: bots posted straight to
@@ -324,4 +330,5 @@ First release, replacing the WordPress site.
   WordPress-style backend was the problem being solved.
 - Comments, likes or a blog. The conversation happens on YouTube, Instagram and Facebook.
 - Hosting the 9,500 photos here. Flickr does that well; the site shows a curated set and links out.
-- Analytics scripts. Cloudflare's own request analytics are enough for a portfolio.
+- Third-party analytics. Cloudflare Web Analytics, cookie-less and from the host itself, is on since
+  2026-12-12 and is as far as it goes; the privacy page names it.

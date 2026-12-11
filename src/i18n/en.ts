@@ -163,7 +163,7 @@ export const en = {
     title: 'Privacy',
     description: 'What Belgian Motorsport does, and doesn’t do, with your data: no cookies, no trackers, and a contact form that goes straight to an inbox.',
     heading: 'Short, because there’s *little to tell*',
-    intro: 'This site is a portfolio. It sets no cookies, runs no analytics and loads nothing from advertising or tracking companies.',
+    intro: 'This site is a portfolio. It sets no cookies and loads nothing from advertising or tracking companies. The only measurement is Cloudflare Web Analytics, which counts page views without cookies and without identifying you.',
     sections: [
       {
         h: 'The contact form',
@@ -175,7 +175,7 @@ export const en = {
       },
       {
         h: 'Hosting',
-        p: 'The site is served by Cloudflare, which keeps the usual short-lived technical logs to run and protect the service. After your first visit your browser may keep a copy of the site so it opens without a connection; that copy stays on your device.',
+        p: 'The site is served by Cloudflare, which keeps the usual short-lived technical logs to run and protect the service. After your first visit your browser may keep a copy of the site so it opens without a connection; that copy stays on your device. Cloudflare Web Analytics, a small script from the same company, counts page views and page speed; it sets no cookies and keeps no record of who you are.',
       },
       {
         h: 'Photos and films',
