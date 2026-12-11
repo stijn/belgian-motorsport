@@ -75,6 +75,8 @@ if (form) {
     } finally {
       button.removeAttribute('aria-busy');
       button.disabled = false;
+      // A Turnstile token is good for one submission; ask for a fresh one for the next.
+      (window as Window & { turnstile?: { reset: () => void } }).turnstile?.reset();
     }
   });
 }

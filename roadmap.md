@@ -4,11 +4,19 @@
 
 - Workers Builds, so a push to `main` deploys the live site (today: `npm run deploy` from a laptop).
 - After go-live: Search Console; delete the `blog.` site at Dreamhost and cancel the hosting plan.
-- Turnstile on the contact form, once real spam shows up.
 - A light theme, if he wants one: the colours are tokens in `src/styles/global.css`.
 - Per-event pages (one page per album with its photos and films), if the one-pager starts to feel
   too small. Not before go-live.
 - Prints and licensing: a short page with prices, when he has decided them.
+
+## 1.11.0 (2026-12-12)
+
+- Turnstile on the contact form. A month of live traffic brought only spam: bots posted straight to
+  the API and so skipped the three-second rule. The Worker now refuses any submission without a valid
+  Turnstile token (widget "belgian-motorsport.com contact form", Managed mode, dark, flexible width);
+  the form asks for a fresh token after every attempt. The privacy page says "uses" instead of "may use".
+- The security policy also allows the speculation rules by hash: Chromium only honours the
+  `'inline-speculation-rules'` keyword for rules the parser inserted, and blocked them after a page swap.
 
 ## 1.10.5 (2026-11-12)
 

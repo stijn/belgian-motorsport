@@ -168,7 +168,7 @@ export const es: Dict = {
     sections: [
       {
         h: 'El formulario de contacto',
-        p: 'Lo que escribes en el formulario (tu nombre, tu dirección de correo electrónico y tu mensaje) se envía una vez, por correo electrónico, a mi buzón, para que pueda responderte. Lo entrega Resend, el servicio de correo que lo transporta, y que conserva una copia durante 30 días en sus servidores en Estados Unidos, conforme al RGPD. No se guarda en ninguna base de datos ni se comparte con nadie más. Contra el spam, Cloudflare limita el número de envíos y el formulario puede usar Cloudflare Turnstile, que comprueba sin acertijos que una petición viene de un navegador.',
+        p: 'Lo que escribes en el formulario (tu nombre, tu dirección de correo electrónico y tu mensaje) se envía una vez, por correo electrónico, a mi buzón, para que pueda responderte. Lo entrega Resend, el servicio de correo que lo transporta, y que conserva una copia durante 30 días en sus servidores en Estados Unidos, conforme al RGPD. No se guarda en ninguna base de datos ni se comparte con nadie más. Contra el spam, Cloudflare limita el número de envíos y el formulario usa Cloudflare Turnstile, que comprueba sin acertijos que una petición viene de un navegador.',
       },
       {
         h: 'Vídeos',

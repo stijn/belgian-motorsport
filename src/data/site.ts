@@ -99,5 +99,5 @@ export const contact = {
    *  address is a secret on the Worker. */
   endpoint: '/api/contact',
   /** Cloudflare Turnstile site key. Leave empty to run without it (the honeypot and rate limit stay). */
-  turnstileSiteKey: import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? '',
+  turnstileSiteKey: import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? '0x4AAAAAAGrftum6H8CrqZ7p',
 } as const;

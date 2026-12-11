@@ -87,9 +87,9 @@ the Worker still supports it: without `RESEND_API_KEY` it uses the `EMAIL` bindi
 5. Test from a phone off wifi: send a message, check it arrives in his inbox, hit Reply and check it
    goes to the sender. Resend → Emails shows each message and its delivery status; the Worker's logs
    are in Workers & Pages → belgian-motorsport → Logs.
-6. Optional, once the form sees spam: Turnstile. Cloudflare → Turnstile → Add widget for
-   `belgian-motorsport.com` (Managed, invisible). Then `npx wrangler secret put TURNSTILE_SECRET`, and
-   `PUBLIC_TURNSTILE_SITE_KEY` with the site key at build time, and redeploy. Without it the form still
+6. Turnstile, on since 2026-12-12 (the form got only spam): the widget "belgian-motorsport.com contact
+   form" (Managed) in Cloudflare → Turnstile; `TURNSTILE_SECRET` is a secret on the Worker, the public
+   site key is the default in `src/data/site.ts` (`PUBLIC_TURNSTILE_SITE_KEY` overrides it). Without it the form still
    has the honeypot, the 3-second rule and the 5-a-minute rate limit.
 
 ## 5. Search
