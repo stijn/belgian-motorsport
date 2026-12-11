@@ -94,9 +94,10 @@ the Worker still supports it: without `RESEND_API_KEY` it uses the `EMAIL` bindi
 
 ## 5. Search
 
-- Google Search Console: verify both domains (DNS TXT, now easy in Cloudflare), submit
-  `https://belgian-motorsport.com/sitemap-index.xml`. No change-of-address is needed: the canonical
-  domain stays the same.
+- Google Search Console: done 2026-12-12. The Domain property `belgian-motorsport.com` is verified
+  through the `google-site-verification` TXT record in the Cloudflare zone (keep that record), and
+  `https://belgian-motorsport.com/sitemap-index.xml` is submitted and read. The redirect domain
+  belgianmotorsport.com needs no property of its own. No change-of-address: the canonical domain stays.
 - Bing Webmaster Tools: import from Search Console.
 - The old WordPress paths redirect (see `public/_redirects`), and the four short links
   `/video`, `/instagram`, `/facebook`, `/photo` still work.
@@ -145,4 +146,4 @@ Open:
   until 2028-09-03, belgianmotorsport.com until 2028-04-07, auto-renew at cost, transfer lock on).
   Nothing of either domain is left at Dreamhost except the hosting plan, with the `blog` site as the
   last thing on it: cancel it in Billing & Account when he agrees.
-- Search Console (step 5) and the Dreamhost cancellation (step 6).
+- The Dreamhost cancellation (step 6).
