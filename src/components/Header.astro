@@ -27,7 +27,7 @@ const languages = langs
 <header class:list={['site-header', { 'over-hero': overHero, 'brand-hidden': overHero }]} data-header>
   <div class="wrap bar">
     <a class="brand" href={href('/', lang)} aria-label={`${site.name}, ${d.nav.home}`} data-brand>
-      <Image src={logo} alt="" width="138" height="51" densities={[1, 2, 3]} loading="eager" class="brand-logo" />
+      <Image src={logo} alt={`${site.name} logo`} width="138" height="51" densities={[1, 2, 3]} loading="eager" class="brand-logo" />
       <span class="brand-text"><strong>{site.name}</strong><em>{site.tagline}</em></span>
     </a>
 

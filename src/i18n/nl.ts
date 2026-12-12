@@ -59,6 +59,7 @@ export const nl: Dict = {
     lead: 'Flybys, vlammen, terugschakelen en on-boards, gemonteerd op de motor in plaats van op een soundtrack. {subs}+ mensen zijn geabonneerd op het kanaal; de nieuwste films staan hier.',
     play: 'Afspelen',
     watchOnYoutube: 'Bekijk op YouTube',
+    stillAlt: 'Beeld uit de film: {title}',
     allFilms: 'Alle {count}+ films op YouTube',
     close: 'Film sluiten',
     prev: 'Vorige film',
@@ -70,6 +71,7 @@ export const nl: Dict = {
     lead: 'Endurance op Spa, historische wagens op Zolder en de Nürburgring, rally’s in Limburg, de Ardennen en de Eifel, heuvelklimmen, testdagen. Elk evenement krijgt zijn eigen album.',
     photos: '{n} foto’s',
     album: 'Album',
+    coverAlt: 'Motorsportfoto’s: {title}',
     all: 'Alle {photos}+ foto’s in {albums}+ albums op Flickr',
   },
   about: {
@@ -91,6 +93,10 @@ export const nl: Dict = {
     counts: { youtube: '{n}+ abonnees', instagram: '{n}+ volgers', facebook: '{n}+ volgers', flickr: '{n}+ foto’s' },
     portraitSoon: 'Portret volgt',
     portraitAlt: 'De fotograaf aan het hek, camera in aanslag, terwijl een racewagen passeert.',
+    portraitAlts: [
+      'De fotograaf in een roze persvest achter de vangrail, terwijl hij een voorbijrijdende grijze Porsche fotografeert.',
+      'De fotograaf gehurkt achter een muurtje langs de baan, camera voor het oog, terwijl een grijze Porsche wegrijdt.',
+    ],
   },
   contact: {
     eyebrow: 'Contact',

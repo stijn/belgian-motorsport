@@ -41,7 +41,7 @@ const portraits = Object.keys(found)
             <figure class="portrait photos">
               {portraits.map((p, i) => (
                 <span class:list={['shot', { active: i === 0 }]} style={p.blur} data-portrait>
-                  <Picture src={p.img} width={960} height={640} alt={i === 0 ? d.about.portraitAlt : ''} widths={[480, 720, 960]} sizes="(min-width: 900px) 40vw, 100vw" formats={['avif', 'webp']} quality={66} loading="lazy" />
+                  <Picture src={p.img} width={960} height={640} alt={i === 0 ? d.about.portraitAlt : (d.about.portraitAlts[i - 1] ?? d.about.portraitAlt)} widths={[480, 720, 960]} sizes="(min-width: 900px) 40vw, 100vw" formats={['avif', 'webp']} quality={66} loading="lazy" />
                 </span>
               ))}
             </figure>

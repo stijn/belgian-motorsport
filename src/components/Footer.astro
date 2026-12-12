@@ -21,7 +21,7 @@ const [before, after] = d.footer.rightsText.split('{link}');
   <div class="wrap grid">
     <div class="col about">
       <a href={href('/', lang)} class="logo" aria-label={`${site.name}, ${d.nav.home}`} data-delight="race">
-        <Image src={logo} alt="" width="160" height="59" densities={[1, 2]} />
+        <Image src={logo} alt={`${site.name} logo`} width="160" height="59" densities={[1, 2]} />
       </a>
       <p class="tagline">{site.tagline}</p>
       <p class="blurb">{d.footer.blurb}</p>

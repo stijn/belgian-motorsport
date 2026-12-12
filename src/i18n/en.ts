@@ -59,6 +59,7 @@ export const en = {
     lead: 'Flybys, flames, downshifts and on-boards, cut to the engine rather than a soundtrack. {subs}+ people subscribe to the channel; the newest films are here.',
     play: 'Play',
     watchOnYoutube: 'Watch on YouTube',
+    stillAlt: 'Still from the film: {title}',
     allFilms: 'All {count}+ films on YouTube',
     close: 'Close the film',
     prev: 'Previous film',
@@ -70,6 +71,7 @@ export const en = {
     lead: 'Endurance at Spa, historics at Zolder and the Nürburgring, rallies in Limburg, the Ardennes and the Eifel, hill climbs, test days. Every event gets its own album.',
     photos: '{n} photos',
     album: 'Album',
+    coverAlt: 'Motorsport photos: {title}',
     all: 'All {photos}+ photos in {albums}+ albums on Flickr',
   },
   about: {
@@ -91,6 +93,10 @@ export const en = {
     counts: { youtube: '{n}+ subscribers', instagram: '{n}+ followers', facebook: '{n}+ followers', flickr: '{n}+ photos' },
     portraitSoon: 'Portrait coming',
     portraitAlt: 'The photographer at the fence, camera up, as a race car passes.',
+    portraitAlts: [
+      'The photographer in a pink media vest behind the guardrail, photographing a grey Porsche as it passes.',
+      'The photographer crouched behind a trackside wall, camera to his eye, as a grey Porsche drives away.',
+    ],
   },
   contact: {
     eyebrow: 'Contact',

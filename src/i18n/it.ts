@@ -59,6 +59,7 @@ export const it: Dict = {
     lead: 'Passaggi, fiamme, scalate e camera car, montati sul motore e non su una colonna sonora. {subs}+ persone seguono il canale; i film più recenti sono qui.',
     play: 'Riproduci',
     watchOnYoutube: 'Guarda su YouTube',
+    stillAlt: 'Fotogramma del video: {title}',
     allFilms: 'Tutti i {count}+ film su YouTube',
     close: 'Chiudi il film',
     prev: 'Film precedente',
@@ -70,6 +71,7 @@ export const it: Dict = {
     lead: 'Endurance a Spa, storiche a Zolder e al Nürburgring, rally in Limburgo, nelle Ardenne e nell’Eifel, cronoscalate, giornate di test. Ogni evento ha il suo album.',
     photos: '{n} foto',
     album: 'Album',
+    coverAlt: 'Foto di automobilismo: {title}',
     all: 'Tutte le {photos}+ foto in {albums}+ album su Flickr',
   },
   about: {
@@ -91,6 +93,10 @@ export const it: Dict = {
     counts: { youtube: '{n}+ iscritti', instagram: '{n}+ follower', facebook: '{n}+ follower', flickr: '{n}+ foto' },
     portraitSoon: 'Ritratto in arrivo',
     portraitAlt: 'Il fotografo alla rete, macchina alzata, al passaggio di un’auto da corsa.',
+    portraitAlts: [
+      'Il fotografo con la pettorina rosa dietro il guardrail, mentre fotografa una Porsche grigia di passaggio.',
+      'Il fotografo accovacciato dietro un muretto a bordo pista, con la macchina all’occhio, mentre una Porsche grigia si allontana.',
+    ],
   },
   contact: {
     eyebrow: 'Contatti',

@@ -59,6 +59,7 @@ export const fr: Dict = {
     lead: 'Passages, flammes, rétrogradages et caméras embarquées, montés sur le moteur plutôt que sur une bande-son. {subs}+ personnes sont abonnées à la chaîne ; les derniers films sont ici.',
     play: 'Lire',
     watchOnYoutube: 'Voir sur YouTube',
+    stillAlt: 'Image du film : {title}',
     allFilms: 'Les {count}+ films sur YouTube',
     close: 'Fermer le film',
     prev: 'Film précédent',
@@ -70,6 +71,7 @@ export const fr: Dict = {
     lead: 'L’endurance à Spa, les historiques à Zolder et au Nürburgring, les rallyes du Limbourg, des Ardennes et de l’Eifel, les courses de côte, les journées d’essais. Chaque événement a son album.',
     photos: '{n} photos',
     album: 'Album',
+    coverAlt: 'Photos de sport automobile : {title}',
     all: 'Les {photos}+ photos dans {albums}+ albums sur Flickr',
   },
   about: {
@@ -91,6 +93,10 @@ export const fr: Dict = {
     counts: { youtube: '{n}+ abonnés', instagram: '{n}+ abonnés', facebook: '{n}+ abonnés', flickr: '{n}+ photos' },
     portraitSoon: 'Portrait à venir',
     portraitAlt: 'Le photographe au grillage, appareil levé, au passage d’une voiture de course.',
+    portraitAlts: [
+      'Le photographe en chasuble rose derrière le rail de sécurité, photographiant une Porsche grise à son passage.',
+      'Le photographe accroupi derrière un muret en bord de piste, l’œil au viseur, tandis qu’une Porsche grise s’éloigne.',
+    ],
   },
   contact: {
     eyebrow: 'Contact',
