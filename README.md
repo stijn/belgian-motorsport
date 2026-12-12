@@ -35,7 +35,7 @@ npm run dev        # http://localhost:4321
 npm run build      # dist/
 npm run preview    # build, then serve dist/ with the Worker through wrangler (http://localhost:8787)
 npm run check      # astro check + the Worker's types
-npm test           # vitest: form validation, email building, CSP hash, AAA contrast of every colour pair
+npm test           # vitest: form validation, email building, CSP hash, AAA contrast of every colour pair, the name in the home titles
 npm run sync       # refresh films and albums from YouTube and Flickr
 npm run icons      # rebuild favicon and app icons from the logo
 npm run cards      # rebuild the share cards (public/og-*.jpg) from his photos, the logo and the site's fonts
@@ -78,8 +78,9 @@ The Worker's generated types come from `npx wrangler types worker/worker-configu
 **Live:** https://belgian-motorsport.com, the Worker in `wrangler.jsonc`: `npm run deploy` (build,
 then `wrangler deploy`) from a machine with Wrangler logged in. Workers Builds can take that over
 (build command `npm run build`, deploy command `npx wrangler deploy`; see docs/go-live.md). GitHub Actions (`.github/workflows/ci.yml`) runs the checks, tests and a build
-on every push and pull request, then `npm run seo` (title and description lengths, canonical,
-hreflang sets, Open Graph) on the built pages. Releases: bump `version` in `package.json`, add the section to
+on every push and pull request, then `npm run seo` (title and description lengths, the name first in
+the home titles, canonical, hreflang sets, Open Graph, the Organization and WebSite structured data)
+on the built pages. Releases: bump `version` in `package.json`, add the section to
 `roadmap.md`, tag `vX.Y.Z`.
 
 ## Rights
