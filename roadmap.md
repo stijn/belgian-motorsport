@@ -9,6 +9,16 @@
   too small. Not before go-live.
 - Prints and licensing: a short page with prices, when he has decided them.
 
+## 1.11.2 (2026-12-12)
+
+- Every photo on the page has alt text, for Google Images: 36 of the 57 images had none. The second
+  and third hero photo and portrait carry their own description, each album cover says "Motorsport
+  photos: <album>" and each film still "Still from the film: <title>", in the six languages, and the
+  logo in the header and footer is named. Screen readers hear nothing twice: the covers and logos sit
+  in links that already have a label, the hero slides were hidden from them, and the film stills now are.
+- `blog.belgian-motorsport.com` redirects to the site (Cloudflare redirect rule, 12 December 2026); it
+  showed Dreamhost's "Site Not Found" page.
+
 ## 1.11.1 (2026-12-12)
 
 - Cloudflare Web Analytics, which Stijn switched on for the zone in November, now actually runs: the

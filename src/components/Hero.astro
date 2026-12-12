@@ -40,7 +40,7 @@ const first = await getImage({ src: slides[0]!.src, widths, format: 'avif', qual
       <div class:list={['slide', { active: i === 0 }]} style={`--focus:${s.focus};${blurStyle(`hero/${s.file}`) ?? ''}`} data-slide>
         <Picture
           src={s.src}
-          alt={i === 0 ? s.alt : ''}
+          alt={s.alt}
           widths={widths}
           sizes={sizes}
           formats={['avif', 'webp']}

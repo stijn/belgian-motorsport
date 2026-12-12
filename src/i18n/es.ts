@@ -60,6 +60,7 @@ export const es: Dict = {
     lead: 'Pasadas, llamas, reducciones y cámaras a bordo, montados al ritmo del motor y no de una banda sonora. Más de {subs} personas siguen el canal; aquí están los vídeos más recientes.',
     play: 'Reproducir',
     watchOnYoutube: 'Ver en YouTube',
+    stillAlt: 'Fotograma del vídeo: {title}',
     allFilms: 'Los más de {count} vídeos en YouTube',
     close: 'Cerrar el vídeo',
     prev: 'Vídeo anterior',
@@ -71,6 +72,7 @@ export const es: Dict = {
     lead: 'Resistencia en Spa, históricos en Zolder y Nürburgring, rallies en Limburgo, las Ardenas y el Eifel, subidas en cuesta, días de pruebas. Cada evento tiene su propio álbum.',
     photos: '{n} fotos',
     album: 'Álbum',
+    coverAlt: 'Fotos de automovilismo: {title}',
     all: 'Las más de {photos} fotos en más de {albums} álbumes en Flickr',
   },
   about: {
@@ -92,6 +94,10 @@ export const es: Dict = {
     counts: { youtube: 'Más de {n} suscriptores', instagram: 'Más de {n} seguidores', facebook: 'Más de {n} seguidores', flickr: 'Más de {n} fotos' },
     portraitSoon: 'Retrato en camino',
     portraitAlt: 'El fotógrafo junto a la valla, cámara en alto, mientras pasa un coche de carreras.',
+    portraitAlts: [
+      'El fotógrafo con chaleco rosa de prensa tras el guardarraíl, fotografiando un Porsche gris a su paso.',
+      'El fotógrafo agachado tras un muro junto a la pista, con la cámara en el ojo, mientras se aleja un Porsche gris.',
+    ],
   },
   contact: {
     eyebrow: 'Contacto',

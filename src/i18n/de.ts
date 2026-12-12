@@ -59,6 +59,7 @@ export const de: Dict = {
     lead: 'Vorbeifahrten, Flammen, Zurückschalten und Onboards, geschnitten auf den Motor statt auf einen Soundtrack. {subs}+ Menschen haben den Kanal abonniert; die neuesten Filme stehen hier.',
     play: 'Abspielen',
     watchOnYoutube: 'Auf YouTube ansehen',
+    stillAlt: 'Standbild aus dem Film: {title}',
     allFilms: 'Alle {count}+ Filme auf YouTube',
     close: 'Film schließen',
     prev: 'Vorheriger Film',
@@ -70,6 +71,7 @@ export const de: Dict = {
     lead: 'Langstrecke in Spa, Historische in Zolder und am Nürburgring, Rallyes in Limburg, den Ardennen und der Eifel, Bergrennen, Testtage. Jedes Event bekommt sein eigenes Album.',
     photos: '{n} Fotos',
     album: 'Album',
+    coverAlt: 'Motorsportfotos: {title}',
     all: 'Alle {photos}+ Fotos in {albums}+ Alben auf Flickr',
   },
   about: {
@@ -91,6 +93,10 @@ export const de: Dict = {
     counts: { youtube: '{n}+ Abonnenten', instagram: '{n}+ Follower', facebook: '{n}+ Follower', flickr: '{n}+ Fotos' },
     portraitSoon: 'Porträt folgt',
     portraitAlt: 'Der Fotograf am Zaun, Kamera im Anschlag, während ein Rennwagen vorbeifährt.',
+    portraitAlts: [
+      'Der Fotograf in rosa Medienweste hinter der Leitplanke, wie er einen vorbeifahrenden grauen Porsche fotografiert.',
+      'Der Fotograf kauert hinter einer Mauer an der Strecke, die Kamera am Auge, während ein grauer Porsche davonfährt.',
+    ],
   },
   contact: {
     eyebrow: 'Kontakt',
