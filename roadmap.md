@@ -8,6 +8,22 @@
 - Per-event pages (one page per album with its photos and films), if the one-pager starts to feel
   too small. Not before go-live.
 - Prints and licensing: a short page with prices, when he has decided them.
+- Being first for the name "belgian motorsport" (the site ranks around second): an About page in the six
+  languages, once he has supplied what the site does not say yet: the name he wants on it (his own, or
+  Belgian Motorsport only), how it began in 2006, the series he covers every season and whether he is
+  accredited, and who he has worked for or been published by. Nothing gets written for him. His to do
+  as well: every profile (YouTube, Flickr, Instagram, Facebook) carries the exact name and a link to
+  the site.
+
+## 1.11.3 (2026-12-12)
+
+- Guards for the name in search, after checking that the pages already do what is needed: each
+  language's home title starts with "Belgian Motorsport" and then says what the site is, in 56 to 59
+  characters, and the structured data on every page holds the `Organization` (the exact name, the
+  site's address, the logo, `sameAs` for YouTube, Instagram, Facebook and Flickr) and the `WebSite`.
+  Titles and structured data are unchanged. New: `npm run seo` fails when a home title stops leading
+  with the name, when the JSON-LD does not parse, or when the `Organization` loses its name, address,
+  logo or a profile the page links with `rel="me"`; `npm test` checks the six titles at the source.
 
 ## 1.11.2 (2026-12-12)
 

@@ -1,8 +1,11 @@
 // Checks the built site (dist/) the way a search engine and a social network read it: every page has a
 // title and description of a sensible length, a canonical URL that matches where it lives, a complete
 // and reciprocal set of hreflang links (one per language plus x-default, each pointing at a page that
-// exists), and the Open Graph / Twitter fields with an image that exists. `npm run seo` after a build;
-// CI runs it too. Exits 1 with the list of problems when something is off.
+// exists), and the Open Graph / Twitter fields with an image that exists. The name has to be findable
+// too: every home page's title starts with the exact name, and its structured data parses and holds the
+// Organization (exact name, the site's address, a logo that exists, sameAs equal to the profiles the
+// page links with rel="me") and the WebSite. `npm run seo` after a build; CI runs it too. Exits 1 with
+// the list of problems when something is off.
 import { readdir, readFile, stat } from 'node:fs/promises';
 import { join, relative } from 'node:path';
 
@@ -10,6 +13,8 @@ const DIST = 'dist';
 const BASE = (process.env.BASE ?? '/').replace(/\/?$/, '/');
 const TITLE_MAX = 60;
 const DESC_MAX = 160;
+/** The name people search for. It leads every home page's title and is the name in the structured data. */
+const NAME = 'Belgian Motorsport';
 
 const pages = [];
 async function walk(dir) {
@@ -51,6 +56,9 @@ for (const file of pages.sort()) {
   const title = decode(html.match(/<title>([^<]*)<\/title>/)?.[1] ?? '');
   if (!title) say(name, 'no <title>');
   else if (title.length > TITLE_MAX) say(name, `title is ${title.length} characters (max ${TITLE_MAX}): ${title}`);
+  // The home page of each language: the name first, then what it is.
+  const isHome = /^([a-z]{2}\/)?$/.test(rel);
+  if (isHome && title && !new RegExp(`^${NAME}\\s*[|:–—-]\\s*\\S`).test(title)) say(name, `home title does not start with "${NAME}" followed by what it is: ${title}`);
 
   const desc = decode(meta(html, 'name', 'description')[0] ?? '');
   if (!desc) say(name, 'no meta description');
@@ -90,6 +98,43 @@ for (const file of pages.sort()) {
       else if (!(await exists(f))) say(name, `hreflang ${a.hreflang} points at a page that doesn't exist: ${a.href}`);
     }
     groups.set(canonical, new Set(alts.map((a) => a.href)));
+  }
+
+  // Structured data: every block is valid JSON; the home pages carry the Organization and the WebSite.
+  const things = [];
+  for (const [, body] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    try {
+      const data = JSON.parse(body);
+      things.push(...[data].flat().flatMap((d) => d?.['@graph'] ?? d));
+    } catch (e) {
+      say(name, `JSON-LD does not parse: ${e.message}`);
+    }
+  }
+  if (isHome) {
+    const home = new URL(BASE, site.origin).href;
+    const ofType = (type) => things.find((x) => [x?.['@type']].flat().includes(type));
+    const org = ofType('Organization');
+    if (!org) say(name, 'no Organization in the JSON-LD');
+    else {
+      if (org.name !== NAME) say(name, `Organization name is "${org.name}", expected "${NAME}"`);
+      if (org.url !== home) say(name, `Organization url is ${org.url}, expected ${home}`);
+      const logo = typeof org.logo === 'string' ? org.logo : org.logo?.url;
+      if (!logo) say(name, 'Organization has no logo');
+      else if (!(await exists(fileFor(logo, site) ?? '/nonexistent'))) say(name, `Organization logo file missing: ${logo}`);
+      const sameAs = [org.sameAs ?? []].flat();
+      const me = links(html, 'me').map((t) => attr(t, 'href'));
+      if (!sameAs.length) say(name, 'Organization has no sameAs');
+      for (const u of sameAs) if (!/^https:\/\//.test(u)) say(name, `sameAs is not an https address: ${u}`);
+      for (const u of me) if (!sameAs.includes(u)) say(name, `sameAs lacks the profile the page links with rel="me": ${u}`);
+      for (const u of sameAs) if (!me.includes(u)) say(name, `sameAs names a profile the page does not link with rel="me": ${u}`);
+    }
+    const web = ofType('WebSite');
+    if (!web) say(name, 'no WebSite in the JSON-LD');
+    else {
+      if (web.name !== NAME) say(name, `WebSite name is "${web.name}", expected "${NAME}"`);
+      if (web.url !== home) say(name, `WebSite url is ${web.url}, expected ${home}`);
+      if (org?.['@id'] && web.publisher?.['@id'] !== org['@id']) say(name, 'WebSite publisher does not point at the Organization');
+    }
   }
 
   // Open Graph and Twitter.
