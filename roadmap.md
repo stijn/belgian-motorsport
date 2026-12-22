@@ -9,6 +9,12 @@
   too small. Not before go-live.
 - Prints and licensing: a short page with prices, when he has decided them.
 
+## 1.12.2 (2026-12-22)
+
+- The sync deletes the covers and film stills that nothing refers to any more. Sixteen had piled up
+  since November, among them the three 2024 albums Stijn spotted (Oldtimer GP, Eifel Rallye Festival,
+  Ferrari Racing Days Nürburgring); none of them was on the live page.
+
 ## 1.12.1 (2026-12-22)
 
 - The sync no longer stores each film's view count, which nothing shows: the first Sunday run would

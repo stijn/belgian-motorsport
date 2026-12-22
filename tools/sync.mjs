@@ -4,7 +4,7 @@
 // - YouTube: the channel's RSS feed (no API key) -> src/data/videos.json, thumbnails in src/assets/videos/
 // - Flickr: the public albums page -> src/data/albums.json, album covers in src/assets/albums/
 // Run `npm run sync`, look at the diff, commit. Nothing on the live site calls YouTube or Flickr.
-import { mkdir, writeFile, access } from 'node:fs/promises';
+import { mkdir, writeFile, access, readdir, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 
 const root = new URL('..', import.meta.url).pathname;
@@ -27,6 +27,13 @@ const download = async (url, dest) => {
   if (!res.ok) throw new Error(`${res.status} ${url}`);
   await writeFile(dest, Buffer.from(await res.arrayBuffer()));
   return true;
+};
+/** Delete the images in `dir` that are no longer in `keep`: a film or album that rolled off the list
+ *  would otherwise leave its cover behind in the repository. */
+const prune = async (dir, keep) => {
+  let gone = 0;
+  for (const f of await readdir(dir)) if (f.endsWith('.jpg') && !keep.has(f)) { await rm(join(dir, f)); gone++; }
+  if (gone) console.log(`  removed ${gone} unused image${gone > 1 ? 's' : ''} from ${dir.slice(root.length)}`);
 };
 const decode = (s) =>
   s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, '’').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n));
@@ -62,6 +69,7 @@ async function youtube() {
     videos.push({ id, title, published, description });
   }
   await writeFile(join(root, 'src/data/videos.json'), JSON.stringify(videos, null, 2) + '\n');
+  await prune(dir, new Set(videos.map((v) => `${v.id}.jpg`)));
   console.log(`YouTube: ${videos.length} films, newest ${videos[0]?.published.slice(0, 10)} "${videos[0]?.title}"`);
 }
 
@@ -114,6 +122,7 @@ async function flickr() {
     });
   }
   await writeFile(join(root, 'src/data/albums.json'), JSON.stringify(albums, null, 2) + '\n');
+  await prune(dir, new Set(albums.map((a) => a.cover)));
   // The totals, for the numbers in src/data/site.ts (stats.albums, the photos and photo views).
   const total = m['sets-models'][0].albumsList.totalItems;
   let views = '';
