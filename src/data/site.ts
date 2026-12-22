@@ -68,18 +68,18 @@ export const accounts = {
  * the icons are line-md names.
  */
 export const stats = {
-  asOf: '2026-11-11',
+  asOf: '2026-12-22',
   since: 2006,
   items: [
     // In order of weight: on a phone only the first ones show without scrolling.
     { key: 'subscribers', value: '125K', icon: 'account' },
-    { key: 'views', value: '62M', icon: 'play' },
+    { key: 'views', value: '63M', icon: 'play' },
     { key: 'photoViews', value: '5.7M', icon: 'image' },
     { key: 'films', value: '2,750', icon: 'youtube' },
     { key: 'photos', value: '9,500', icon: 'camera' },
   ],
   /** Albums on Flickr (the Events section shows the newest; `npm run sync` prints the current total). */
-  albums: '430',
+  albums: '435',
 } as const;
 
 /** Icons (Font Awesome) for the four services; the words are in src/i18n/ (about.services). */

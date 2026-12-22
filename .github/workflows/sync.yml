@@ -1,0 +1,44 @@
+# Every Sunday morning: pull the newest films and albums from YouTube and Flickr. When something
+# changed, build and deploy the site, then commit the new data so the repository matches what is live.
+# Run it by hand from the Actions tab (workflow_dispatch) to see it work; that always deploys.
+# Needs one repository secret, CLOUDFLARE_API_TOKEN: a token with Workers Scripts and Workers Routes
+# edit on this account and zone only (the account id is in wrangler.jsonc).
+name: Sync
+on:
+  schedule:
+    - cron: '0 6 * * 0' # Sunday 06:00 UTC, 07:00 or 08:00 in Belgium
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: sync
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - name: Pull the newest films and albums
+        run: |
+          node tools/sync.mjs youtube
+          node tools/sync.mjs flickr || echo "::warning::Flickr did not answer; the albums stay as they are"
+      - name: Anything new?
+        id: changes
+        run: |
+          git add -A src/data src/assets/videos src/assets/albums
+          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Build and deploy
+        if: steps.changes.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npm run deploy
+      - name: Commit the data
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git add -A src/data src/assets/videos src/assets/albums
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Sync: newest films and albums ($(date -u +%Y-%m-%d))"
+          git push

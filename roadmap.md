@@ -3,11 +3,21 @@
 ## Next
 
 - Workers Builds, so a push to `main` deploys the live site (today: `npm run deploy` from a laptop).
-- After go-live: Search Console; delete the `blog.` site at Dreamhost and cancel the hosting plan.
+- Delete the `blog.` site at Dreamhost and cancel the hosting plan.
 - A light theme, if he wants one: the colours are tokens in `src/styles/global.css`.
 - Per-event pages (one page per album with its photos and films), if the one-pager starts to feel
   too small. Not before go-live.
 - Prints and licensing: a short page with prices, when he has decided them.
+
+## 1.12.0 (2026-12-22)
+
+- The site keeps itself current: a GitHub Actions workflow (`.github/workflows/sync.yml`) runs every
+  Sunday morning, pulls the newest films and albums, and when something changed builds, deploys and
+  commits the data. It can also be run by hand from the Actions tab. Maarten asked for this once the
+  December films were missing.
+- Synced today: twelve films up to 18 December, the newest 25 of 435 albums (five new since
+  November). Stats refreshed: 63M film views, 435 albums; the rest had not moved.
+- Search Console is verified, so that item leaves "Next".
 
 ## 1.11.2 (2026-12-12)
 

@@ -1,5 +1,59 @@
 [
   {
+    "id": "72177720337474230",
+    "title": "Spa Six Hours 2026",
+    "slug": "spa-six-hours-2026",
+    "year": 2026,
+    "photos": 4,
+    "cover": "72177720337474230.jpg",
+    "url": "https://www.flickr.com/photos/belgian-motorsport/albums/72177720337474230/"
+  },
+  {
+    "id": "72177720337343466",
+    "title": "Spa Summer Classic 2026",
+    "slug": "spa-summer-classic-2026",
+    "year": 2026,
+    "photos": 14,
+    "cover": "72177720337343466.jpg",
+    "url": "https://www.flickr.com/photos/belgian-motorsport/albums/72177720337343466/"
+  },
+  {
+    "id": "72177720337510887",
+    "title": "Historic GP, Zolder 2026",
+    "slug": "historic-gp-zolder-2026",
+    "year": 2026,
+    "photos": 19,
+    "cover": "72177720337510887.jpg",
+    "url": "https://www.flickr.com/photos/belgian-motorsport/albums/72177720337510887/"
+  },
+  {
+    "id": "72177720337171425",
+    "title": "Spa Rally 2026",
+    "slug": "spa-rally-2026",
+    "year": 2026,
+    "photos": 11,
+    "cover": "72177720337171425.jpg",
+    "url": "https://www.flickr.com/photos/belgian-motorsport/albums/72177720337171425/"
+  },
+  {
+    "id": "72177720337004104",
+    "title": "Oldtimer GP 2026",
+    "slug": "oldtimer-gp-2026",
+    "year": 2026,
+    "photos": 36,
+    "cover": "72177720337004104.jpg",
+    "url": "https://www.flickr.com/photos/belgian-motorsport/albums/72177720337004104/"
+  },
+  {
+    "id": "72177720337003674",
+    "title": "Rally van Zuid Limburg 2026",
+    "slug": "rally-van-zuid-limburg-2026",
+    "year": 2026,
+    "photos": 6,
+    "cover": "72177720337003674.jpg",
+    "url": "https://www.flickr.com/photos/belgian-motorsport/albums/72177720337003674/"
+  },
+  {
     "id": "72177720335746495",
     "title": "Rally 4 Passion 2026 - Huy Rally Festival",
     "slug": "rally-4-passion-2026-huy-rally-festival",
@@ -22,7 +76,7 @@
     "title": "Rallye Charlemagne 2026",
     "slug": "rallye-charlemagne-2026",
     "year": 2026,
-    "photos": 5,
+    "photos": 14,
     "cover": "72177720334853898.jpg",
     "url": "https://www.flickr.com/photos/belgian-motorsport/albums/72177720334853898/"
   },
@@ -49,7 +103,7 @@
     "title": "2026 Testdays at Zolder",
     "slug": "2026-testdays-at-zolder",
     "year": 2026,
-    "photos": 19,
+    "photos": 21,
     "cover": "72177720332394489.jpg",
     "url": "https://www.flickr.com/photos/belgian-motorsport/albums/72177720332394489/"
   },
@@ -130,7 +184,7 @@
     "title": "Curbstone Events Testdays 2025-05",
     "slug": "curbstone-events-testdays-2025-05",
     "year": 2025,
-    "photos": 27,
+    "photos": 28,
     "cover": "72177720326303651.jpg",
     "url": "https://www.flickr.com/photos/belgian-motorsport/albums/72177720326303651/"
   },
@@ -169,59 +223,5 @@
     "photos": 6,
     "cover": "72177720324907539.jpg",
     "url": "https://www.flickr.com/photos/belgian-motorsport/albums/72177720324907539/"
-  },
-  {
-    "id": "72177720324510497",
-    "title": "2025 Testdays at Circuit Zolder",
-    "slug": "2025-testdays-at-circuit-zolder",
-    "year": 2025,
-    "photos": 28,
-    "cover": "72177720324510497.jpg",
-    "url": "https://www.flickr.com/photos/belgian-motorsport/albums/72177720324510497/"
-  },
-  {
-    "id": "72177720324106577",
-    "title": "Rally van Haspengouw 2025",
-    "slug": "rally-van-haspengouw-2025",
-    "year": 2025,
-    "photos": 6,
-    "cover": "72177720324106577.jpg",
-    "url": "https://www.flickr.com/photos/belgian-motorsport/albums/72177720324106577/"
-  },
-  {
-    "id": "72177720321679204",
-    "title": "Porsche Cayman 981 2.7l PSE",
-    "slug": "porsche-cayman-981-2-7l-pse",
-    "year": null,
-    "photos": 10,
-    "cover": "72177720321679204.jpg",
-    "url": "https://www.flickr.com/photos/belgian-motorsport/albums/72177720321679204/"
-  },
-  {
-    "id": "72177720320254169",
-    "title": "Ferrari Racing Days, Nürburgring 2024",
-    "slug": "ferrari-racing-days-nurburgring-2024",
-    "year": 2024,
-    "photos": 30,
-    "cover": "72177720320254169.jpg",
-    "url": "https://www.flickr.com/photos/belgian-motorsport/albums/72177720320254169/"
-  },
-  {
-    "id": "72177720319735027",
-    "title": "Eifel Rallye Festival 2024",
-    "slug": "eifel-rallye-festival-2024",
-    "year": 2024,
-    "photos": 16,
-    "cover": "72177720319735027.jpg",
-    "url": "https://www.flickr.com/photos/belgian-motorsport/albums/72177720319735027/"
-  },
-  {
-    "id": "72177720319517975",
-    "title": "Oldtimer GP 2024",
-    "slug": "oldtimer-gp-2024",
-    "year": 2024,
-    "photos": 37,
-    "cover": "72177720319517975.jpg",
-    "url": "https://www.flickr.com/photos/belgian-motorsport/albums/72177720319517975/"
   }
 ]
