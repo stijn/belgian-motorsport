@@ -9,6 +9,12 @@
   too small. Not before go-live.
 - Prints and licensing: a short page with prices, when he has decided them.
 
+## 1.12.1 (2026-12-22)
+
+- The sync no longer stores each film's view count, which nothing shows: the first Sunday run would
+  otherwise commit and redeploy every week for two moving numbers. Now it only acts when a film or
+  album is new.
+
 ## 1.12.0 (2026-12-22)
 
 - The site keeps itself current: a GitHub Actions workflow (`.github/workflows/sync.yml`) runs every
